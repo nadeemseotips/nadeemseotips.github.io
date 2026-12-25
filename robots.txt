@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nadeemseotips.github.io/sitemap.xml
+
+
